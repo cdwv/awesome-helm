@@ -120,6 +120,7 @@ Testing Helm charts
 * [`ct`, Official CLI for testing](https://github.com/helm/chart-testing) - CLI tool for linting and testing Helm charts.
 * [helm-unittest](https://github.com/helm-unittest/helm-unittest) - BDD styled unit test framework for Kubernetes Helm charts as a Helm plugin.
 * [helm-chartsnap](https://github.com/jlandowner/helm-chartsnap) - Snapshot testing tool for Helm charts. Allows you to compare the rendered output of a Helm chart against a snapshot.
+* [k8s-guardian](https://github.com/andronaft/k8s-guardian) - Checks Helm charts, plain manifests and Kustomize overlays against reliability and security rules, with safe automatic fixes and a check against the target cluster.
 
 
 Community
