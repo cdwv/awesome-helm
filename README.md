@@ -38,6 +38,7 @@ Official Kubernetes Helm repositories
 * [Fairwinds](https://hub.helm.sh/charts/fairwinds-stable) - Chart hub by Fairwinds
 * [ChartCenter](https://chartcenter.io) - Central repository of Helm charts by JFrog
 * [Meshery Catalog](https://meshery.io/catalog) - Well-architected patterns for Kubernetes and all CNCF projects
+* [Ravenstash](https://ravenstash.com/helm/) - Hosted private registry that stores Helm charts as OCI artifacts next to container images, with a free plan for individual developers
   
 Application repositories
 ------------------------
