@@ -109,6 +109,7 @@ Helm-related tools
 * [YAML Validator](https://yamlvalidator.dev) - Online YAML validator and [Chrome extension](https://chromewebstore.google.com/detail/yaml-validator/gjgbohnlhijomhfiflapnlnmcpckgigg) with JSON Schema support for Helm Charts, Kubernetes, and other formats, plus YAML code folding on GitHub
 * [Qovery](https://www.qovery.com/) - Enterprise Kubernetes management platform that natively deploys Helm charts from public/private repositories or Git repos. Includes Terraform provider, CLI, API, and [AI Agent Skill](https://github.com/Qovery/qovery-skills) for AI-assisted deployment.
 * [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with Helm chart deployment, deployed via its own Helm chart for easy installation
+* [chartfmt](https://github.com/ReachR8/chartfmt) - Formatter for Helm chart templates that formats the YAML and verifies helm template output is unchanged.
 
 
 Testing
