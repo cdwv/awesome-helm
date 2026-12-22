@@ -60,6 +60,7 @@ These usually hold a single chart or a group of connected charts. Can be more up
 Plugins
 -------
 
+* [Helm Agent Preflight](https://github.com/tosin2013/helm-agent-preflight) - Plugin that qualifies Helm upgrades offline: diffs baseline vs candidate renders, evaluates Rego policies, and emits a PASS / BLOCK / INDETERMINATE verdict before anything deploys.
 * [Helm Blob](https://github.com/C123R/helm-blob) - Plugin that allows you to manage helm repositories on the blob storage like Azure Blob, GCS, S3, etc.
 * [Helm Cel](https://github.com/idsulik/helm-cel) - Plugin that uses Common Expression Language ([CEL](https://cel.dev/)) to validate values.
 * [Helm Diff](https://github.com/databus23/helm-diff) - Plugin that shows a diff explaing what a `helm upgrade` and `helm rollback` would change. It can also compare two separate revisions of the release.
