@@ -56,6 +56,7 @@ These usually hold a single chart or a group of connected charts. Can be more up
 * [Elastic](https://github.com/elastic/helm-charts/) - Official helm charts for [Elatic.co](https://www.elastic.co/)'s open source products (ElasticSearch, Kibana & filebeat)
 * [Mocktail](https://github.com/Huseyinnurbaki/mocktail) - Helm chart for deploying the free, tiny mock api server Mocktail
 * [KubeStellar Console](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes management console with built-in Helm chart for one-command deployment
+* [Filament](https://github.com/galaxy-io/filament/tree/main/charts/filament) - Helm chart for Filament, an open-source data replication engine (full, incremental and CDC replication with checkpointing and batch verification). Deploys the server, control plane and workers on Kubernetes.
 
 Plugins
 -------
